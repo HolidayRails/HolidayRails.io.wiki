@@ -1,7 +1,7 @@
 [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html) (mostly installing)  
 There is also the [installfest page](http://installfest.railsbridge.org/installfest/) from [Raislbridge](http://railsbridge.org/).   
 
-Daniel Kehoe's book, [Learn Ruby on Rails](https://drive.google.com/file/d/0By2AnOrrAKJvUHRUYjhRd1Q0Tjg/view?usp=sharing) (version 2.0.1) 
+Daniel Kehoe's book, [Learn Ruby on Rails](https://drive.google.com/file/d/0By2AnOrrAKJvUHRUYjhRd1Q0Tjg/view?usp=sharing) (version 2.0.1). 
 
 Michael Hartl's book, [Ruby on Rails Tutorial ](https://www.railstutorial.org/book/) (3rd edition).  
 
