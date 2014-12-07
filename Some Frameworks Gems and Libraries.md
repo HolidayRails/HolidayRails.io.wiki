@@ -6,4 +6,4 @@
 
 [Bourbon](http://bourbon.io/) (front-end gem, like Bootstrap, but with a focus on SaSS)  
 
-[Foundation](http://foundation.zurb.com/) (this one, I think...)
+[Foundation](http://foundation.zurb.com/) (via Daniel Kehoe and [the apps project](https://github.com/RailsApps/rails-foundation/))
