@@ -1,3 +1,8 @@
-Welcome to the HolidayRails.io wiki!  
+[Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html) (mostly installing)  
+There is also the [installfest page](http://installfest.railsbridge.org/installfest/) from [Raislbridge](http://railsbridge.org/).   
 
-Go to the [Rails Resources](https://github.com/HolidayRails/HolidayRails.io/wiki/Rails-Resources) page to get started.
+Daniel Kehoe's book, [Learn Ruby on Rails](https://drive.google.com/file/d/0By2AnOrrAKJvUHRUYjhRd1Q0Tjg/view?usp=sharing) (version 2.0.1) 
+
+Michael Hartl's book, [Ruby on Rails Tutorial ](https://www.railstutorial.org/book/) (3rd edition).  
+
+[Beginning Rails 4](https://drive.google.com/file/d/0BwC8q2Km43oySklXcWpXaXpJOHRhZ1hqR1dia1NfOVVhOGJV/view?usp=sharing) (another book, multiple authors with authority, 300+ pages) 
