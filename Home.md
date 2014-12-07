@@ -1,1 +1,3 @@
-Welcome to the HolidayRails.io wiki!
+Welcome to the HolidayRails.io wiki!  
+
+Go to the Rails Resources page to get started.
