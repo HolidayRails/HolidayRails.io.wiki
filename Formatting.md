@@ -1,6 +1,6 @@
-[Jekyll](https://rubygems.org/gems/jekyll) (rugy gem, web framework good for blogs and more)  
+[Jekyll](https://rubygems.org/gems/jekyll) (ruby gem, micro-framework good for blogs and more)  
 
-[Sinatra](http://www.sinatrarb.com/) (gem railsbridge uses for its website) 
+[Sinatra](http://www.sinatrarb.com/) (micro-framework railsbridge uses for its website) 
 
 [Bourbon](http://bourbon.io/) (front-end, like Bootstrap, but for SaSS)  
 
