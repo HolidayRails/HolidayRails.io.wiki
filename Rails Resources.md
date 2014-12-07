@@ -1,5 +1,5 @@
 [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html) (mostly installing)  
-There is also the [installfest page](http://installfest.railsbridge.org/installfest/) from [Raislbridge](http://railsbridge.org/). 
+There is also the [installfest page](http://installfest.railsbridge.org/installfest/) from [Railsbridge](http://railsbridge.org/). 
 
 [Railsbridge Curriculum](http://docs.railsbridge.org/docs/)  
 
