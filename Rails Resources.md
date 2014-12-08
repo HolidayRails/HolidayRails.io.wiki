@@ -11,10 +11,6 @@ Michael Hartl's book, [Ruby on Rails Tutorial ](https://www.railstutorial.org/bo
 
 [Rails Beginner Cheat Sheet](http://www.pragtob.info/rails-beginner-cheatsheet/index.html)  
 
-The [Ruby Doc Project](http://ruby-doc.org/)  
-
-[Ruby Gems](https://rubygems.org/)
-
 There is actually a [Rails Hotline](http://rails.pockethotline.com/)!!!  
 
 [More resources](http://railsapps.github.io/ruby-and-rails.html) from Daniel Kehoe.
