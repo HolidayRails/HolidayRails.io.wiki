@@ -13,6 +13,8 @@ Michael Hartl's book, [Ruby on Rails Tutorial ](https://www.railstutorial.org/bo
 
 The [Ruby Doc Project](http://ruby-doc.org/)  
 
+[Ruby Gems](https://rubygems.org/)
+
 There is actually a [Rails Hotline](http://rails.pockethotline.com/)!!!  
 
 [More resources](http://railsapps.github.io/ruby-and-rails.html) from Daniel Kehoe.
