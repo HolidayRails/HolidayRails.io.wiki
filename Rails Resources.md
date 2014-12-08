@@ -9,6 +9,8 @@ Michael Hartl's book, [Ruby on Rails Tutorial ](https://www.railstutorial.org/bo
 
 [Beginning Rails 4](https://drive.google.com/file/d/0BwC8q2Km43oySklXcWpXaXpJOHRhZ1hqR1dia1NfOVVhOGJV/view?usp=sharing) (another book, multiple authors, good overview of MVC)  
 
+[Rails Beginner Cheat Sheet](http://www.pragtob.info/rails-beginner-cheatsheet/index.html)  
+
 The [Ruby Doc Project](http://ruby-doc.org/)  
 
 There is actually a [Rails Hotline](http://rails.pockethotline.com/)!!!  
