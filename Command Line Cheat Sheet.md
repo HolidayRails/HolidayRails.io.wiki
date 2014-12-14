@@ -11,7 +11,9 @@ toggle between gemsets
 `$ rvm gemset use learn-rails`  
 
 include hidden files in list:  
-`$ ls -1pa`
+`$ ls -1pa`  
+
+Git stuff...  
 
 There are three forms of the git add command:  
 `$ git add foo.txt` adds a file named foo.txt  
@@ -23,6 +25,8 @@ Git commit
 Git push  
 
 Git status  
+
+Git reset  
 
 View project history  
 `$ git log`  
