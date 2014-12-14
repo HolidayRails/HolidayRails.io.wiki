@@ -8,7 +8,7 @@ check versions of things
 toggle between gemsets  
 `$ rvm gemset use global`
 `$ rvm gemset use default`
-`$ rvm gemsetuse learn-rails`  
+`$ rvm gemset use learn-rails`  
 
 include hidden files in list:  
 `$ ls -1pa`
