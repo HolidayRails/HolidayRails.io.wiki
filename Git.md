@@ -3,7 +3,7 @@
 First fork the repo on your Github account  
 Then get the clone URL of your fork (right sidebar of your fork's page)  
 Use this URL to clone the fork to you computer in your terminal  
-$ git clone URL  
+     `$ git clone URL` 
 
 Now, sync the cloned fork to work with the original repo 
 First in your terminal, make sure you're in the right directory
