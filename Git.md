@@ -6,7 +6,7 @@ Use this URL to clone the fork to you computer in your terminal
      `$ git clone URL`  
 (The URL will look something like https://github.com/username/forkname.git)
 
-Now, sync the cloned fork to work with the original repo 
+Now, sync the cloned fork to work with the original repo  
 First in your terminal, make sure you're in the right directory  
      `$ git remote -v `  
 You should see two lines:  
