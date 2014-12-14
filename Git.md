@@ -5,7 +5,7 @@ Now go to your own Github page, find the fork, and open up its page.
 Get the clone URL of the fork from the right sidebar of your fork's page.  
 Use this URL to clone the fork onto your computer in your terminal:  
 
-     `$ git clone URL`  
+``$ git clone URL``  
 (The URL will look something like https://github.com/username/forkname.git)
 
 Now, sync the cloned fork to work with the original repo  
@@ -21,11 +21,11 @@ You should see two lines:
 Go back to the original project repo on Github (NOT your fork--the ORIGINAL).  
 Get the URL from the original repo and use this URL for the last step:  
 
-     `$ git remote add upstream URL OF THE ORIGINIAL REPO `  
+`$ git remote add upstream URL OF THE ORIGINIAL REPO `  
 
 Check to make sure it worked:  
 
-     `$ git remote -v `  
+`$ git remote -v `  
 
 You should now see four lines instead of two:  
 
