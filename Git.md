@@ -10,16 +10,21 @@ Use this URL to clone the fork onto your computer in your terminal:
 Now, sync the cloned fork to work with the original repo  
 First in your terminal, make sure you're in the right directory  
      `$ git remote -v `  
+
 You should see two lines:  
+
      origin URL OF YOUR FORK (fetch)  
      origin URL OF YOUR FORK (push)  
 
-Go back to the original project repo on Github (NOT your fork--the ORIGINAL) and get that URL for the last step:  
+Go back to the original project repo on Github (NOT your fork--the ORIGINAL).  
+Get the URL from the original repo and use this URL for the last step:  
      `$ git remote add upstream URL OF THE ORIGINIAL REPO `  
 
-Check to make sure it worked  
+Check to make sure it worked:  
      `$ git remote -v `  
+
 You should now see four lines instead of two:  
+
      origin URL OF YOUR FORK (fetch)  
      origin URL OF YOUR FORK (push)  
      upstream URL OF ORIGINAL REPO (fetch)   
