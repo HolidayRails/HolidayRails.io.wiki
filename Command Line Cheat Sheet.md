@@ -15,20 +15,22 @@ include hidden files in list:
 
 Git stuff...  
 
-There are three forms of the git add command:  
+`$ git status` to check stuff
+
+There are at least three forms of the git add command:  
 `$ git add foo.txt` adds a file named foo.txt  
 `$ git add . `adds all new files and changed files, except deleted files  
 `$ git add -A `adds everything, including deletions  
 
-Git commit  
+Here are two forms of commit  
+$ git commit -m 'add message here'  
+$ git commit -a stages and commits all files tracked, modified  
 
-Git push  
+Two different ways to reboot your local git repo  
+`$ git reset --hard HEAD` takes you back to your most recent commit  
+`$ git fetch origin` and then `git reset --hard origin/master` throws away local commits  
 
-Git status  
-
-Git reset  
-
-View project history  
+Two ways to view project history  
 `$ git log`  
 `$ git log --oneline`  
 
