@@ -1,8 +1,9 @@
-[Forking](https://help.github.com/articles/fork-a-repo/)  
+[Forking](https://help.github.com/articles/fork-a-repo/) team projects  
 
-First fork the repo onto your Github account  
-Then get the clone URL of your fork (right sidebar of your fork's page)  
-Use this URL to clone the fork to you computer in your terminal  
+First fork the project's repo by clicking on the fork option on the project page.  
+Now go to your own Github page, find the fork, and open up its page.    
+Get the clone URL of the fork from the right sidebar of your fork's page.  
+Use this URL to clone the fork onto your computer in your terminal:  
      `$ git clone URL`  
 (The URL will look something like https://github.com/username/forkname.git)
 
@@ -13,7 +14,7 @@ You should see two lines:
      origin URL OF YOUR FORK (fetch)  
      origin URL OF YOUR FORK (push)  
 
-Go back to the original repo on Github and get that URL for the last step  
+Go back to the original project repo on Github (NOT your fork--the ORIGINAL) and get that URL for the last step:  
      `$ git remote add upstream URL OF THE ORIGINIAL REPO `  
 
 Check to make sure it worked  
