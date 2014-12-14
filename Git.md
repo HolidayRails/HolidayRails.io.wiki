@@ -1,4 +1,4 @@
-[Forking](https://help.github.com/articles/fork-a-repo/) team projects  
+[Forking team projects](https://help.github.com/articles/fork-a-repo/)  
 
 First fork the project's repo by clicking on the fork option on the project page.  
 Now go to your own Github page, find the fork, and open up its page.    
@@ -11,7 +11,7 @@ Use this URL to clone the fork onto your computer in your terminal:
 Now, sync the cloned fork to work with the original repo  
 First in your terminal, make sure you're in the right directory:  
 
-     `$ git remote -v `  
+``$ git remote -v`` 
 
 You should see two lines:  
 
