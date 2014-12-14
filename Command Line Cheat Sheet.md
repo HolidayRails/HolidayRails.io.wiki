@@ -1,4 +1,3 @@
-Cheat sheet...  
 
 check versions of things  
 `$ ruby -v`
