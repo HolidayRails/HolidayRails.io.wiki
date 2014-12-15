@@ -1,5 +1,7 @@
 The [Ruby Doc Project](http://ruby-doc.org/) (Ruby API)  
 
+[API Dock](http://apidock.com/)
+
 [Ruby Gems](https://rubygems.org/)  
 
 The [Ruby Toolbox](https://www.ruby-toolbox.com/)  
