@@ -1,4 +1,4 @@
-The [Ruby Doc Project](http://ruby-doc.org/)  
+The [Ruby Doc Project](http://ruby-doc.org/) (Ruby API)  
 
 [Ruby Gems](https://rubygems.org/)  
 
