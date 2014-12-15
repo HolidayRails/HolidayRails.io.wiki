@@ -8,6 +8,8 @@ The [Ruby Toolbox](https://www.ruby-toolbox.com/)
 
 [Pragmatic Ruby](http://ruby-doc.com/docs/ProgrammingRuby/)  
 
+[Railsbridge Ruby Curriculum](http://curriculum.railsbridge.org/ruby/ruby)
+
 
 
 
