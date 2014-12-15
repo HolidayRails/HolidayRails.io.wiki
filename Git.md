@@ -35,3 +35,26 @@ You should now see four lines instead of two:
      upstream URL OF ORIGINAL REPO (push)   
 
 YAY!
+  
+  
+More git stuff...  
+
+`$ git status` to check stuff
+
+There are at least three forms of the git add command:  
+`$ git add foo.txt` adds a file named foo.txt  
+`$ git add . `adds all new files and changed files, except deleted files  
+`$ git add -A `adds everything, including deletions  
+
+Here are two forms of commit  
+`$ git commit -m 'add message here' `  
+`$ git commit -a` stages and commits all files tracked, modified  
+
+Two different ways to reboot your local git repo:  
+`$ git reset --hard HEAD` takes you back to your most recent local commit.  
+To discard all local changes and reset back to the main repo,  
+first `$ git fetch origin` and then `$ git reset --hard origin/master`  
+
+Two ways to view project history  
+`$ git log`  
+`$ git log --oneline`  
