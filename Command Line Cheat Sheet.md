@@ -23,12 +23,13 @@ There are at least three forms of the git add command:
 `$ git add -A `adds everything, including deletions  
 
 Here are two forms of commit  
-$ git commit -m 'add message here'  
-$ git commit -a stages and commits all files tracked, modified  
+`$ git commit -m 'add message here' ` 
+`$ git commit -a` stages and commits all files tracked, modified  
 
 Two different ways to reboot your local git repo  
 `$ git reset --hard HEAD` takes you back to your most recent commit  
-`$ git fetch origin` and then `git reset --hard origin/master` throws away local commits  
+To throw away all local changes and reset back to the main repo,  
+first `$ git fetch origin` and then `git reset --hard origin/master`  
 
 Two ways to view project history  
 `$ git log`  
