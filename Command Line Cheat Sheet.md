@@ -29,7 +29,7 @@ Here are two forms of commit
 Two different ways to reboot your local git repo:  
 `$ git reset --hard HEAD` takes you back to your most recent local commit.  
 To discard all local changes and reset back to the main repo,  
-first `$ git fetch origin` and then `git reset --hard origin/master`  
+first `$ git fetch origin` and then `$ git reset --hard origin/master`  
 
 Two ways to view project history  
 `$ git log`  
