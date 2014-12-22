@@ -1,4 +1,4 @@
-[Forking team projects](https://help.github.com/articles/fork-a-repo/)  
+[Forking other people's projects](https://help.github.com/articles/fork-a-repo/)  
 
 First fork the project's repo by clicking on the fork option on the project page.  
 Now go to your own Github page, find the fork, and open up its page.    
