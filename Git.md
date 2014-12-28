@@ -35,6 +35,9 @@ You should now see four lines instead of two:
      upstream URL OF ORIGINAL REPO (push)   
 
 YAY!
+
+
+[Basic Branching and Merging](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
   
   
 More git stuff...  
