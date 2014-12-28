@@ -1,4 +1,9 @@
-[Forking other people's projects](https://help.github.com/articles/fork-a-repo/)  
+
+[Basic Branching and Merging](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)  
+(Notes forthcoming...)  
+
+  
+Forking other people's projects](https://help.github.com/articles/fork-a-repo/)  
 
 First fork the project's repo by clicking on the fork option on the project page.  
 Now go to your own Github page, find the fork, and open up its page.    
@@ -34,11 +39,9 @@ You should now see four lines instead of two:
      upstream URL OF ORIGINAL REPO (fetch)   
      upstream URL OF ORIGINAL REPO (push)   
 
-YAY!
+YAY!  
 
 
-[Basic Branching and Merging](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
-  
   
 More git stuff...  
 
