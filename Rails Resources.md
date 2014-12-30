@@ -3,7 +3,8 @@ There is also the [installfest page](http://installfest.railsbridge.org/installf
 
 [Railsbridge Curriculum](http://docs.railsbridge.org/docs/)  
 
-Daniel Kehoe's book, [Learn Ruby on Rails](https://drive.google.com/file/d/0By2AnOrrAKJvUHRUYjhRd1Q0Tjg/view?usp=sharing) (version 2.0.1) Skim to Chapter 8. 
+Daniel Kehoe's book, [Learn Ruby on Rails](https://drive.google.com/file/d/0By2AnOrrAKJvUHRUYjhRd1Q0Tjg/view?usp=sharing) (version 2.0.1) Skim to Chapter 8.  
+[example app](https://github.com/RailsApps/learn-rails) on Github
 
 Michael Hartl's book, [Ruby on Rails Tutorial ](https://www.railstutorial.org/book/) (3rd edition) Skim to Chapter 4.  
 
