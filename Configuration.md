@@ -1,1 +1,0 @@
-[A few resources](http://www.gotealeaf.com/blog/managing-environment-configuration-variables-in-rails)
