@@ -4,6 +4,8 @@
 
 [Pragmatic Ruby](http://ruby-doc.com/docs/ProgrammingRuby/)  
 
+[Poignant Ruby](http://www.rubyinside.com/media/poignant-guide.pdf)  
+
 [Learn Ruby the Hard Way](http://learnrubythehardway.org/book/)  
 
 [Railsbridge Ruby Curriculum](http://curriculum.railsbridge.org/ruby/ruby)  
