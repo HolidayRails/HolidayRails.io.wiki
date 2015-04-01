@@ -1,13 +1,11 @@
+[Slide deck from GDI intro to Git and Github](https://girldevelopit.github.io/gdi-core-git-github/#/)  
+
 [Using Git Responsibly](http://tutorials.jumpstartlab.com/academy/workshops/using_git_responsibly.html)  
 
-[Basic Branching and Merging](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)  
-  
-
-(Notes forthcoming...)  
+[Basic Branching and Merging](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) (Notes forthcoming...)  
 
   
 [Forking other people's projects](https://help.github.com/articles/fork-a-repo/)  
-
 First fork the project's repo by clicking on the fork option on the project page.  
 Now go to your own Github page, find the fork, and open up its page.    
 Get the clone URL of the fork from the right sidebar of your fork's page.  
