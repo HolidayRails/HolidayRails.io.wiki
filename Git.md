@@ -1,6 +1,8 @@
 [Slide deck from GDI intro to Git and Github](https://girldevelopit.github.io/gdi-core-git-github/#/)  
 
-[Using Git Responsibly](http://tutorials.jumpstartlab.com/academy/workshops/using_git_responsibly.html)  
+[Using Git Responsibly](http://tutorials.jumpstartlab.com/academy/workshops/using_git_responsibly.html)
+
+[Atlassian tutorials](https://www.atlassian.com/git/tutorials/setting-up-a-repository)   
 
 [Basic Branching and Merging](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) (Notes forthcoming...)  
 
